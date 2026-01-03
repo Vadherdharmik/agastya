@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agastya"
+version = "1.0.1"
+description = "utility module"
+authors = [{ name="Dharmik Vadher", email="dharmikv972@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["."]
